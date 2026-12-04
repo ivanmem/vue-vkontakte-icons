@@ -1514,6 +1514,7 @@ import _Icon24CloudArrowUpOutline from '@vkontakte/icons/src/svg/24/cloud_arrow_
 import _Icon24CloudOutline from '@vkontakte/icons/src/svg/24/cloud_outline_24.svg?component';
 import _Icon24CloudPlusOutline from '@vkontakte/icons/src/svg/24/cloud_plus_outline_24.svg?component';
 import _Icon24CloudSlashOutline from '@vkontakte/icons/src/svg/24/cloud_slash_outline_24.svg?component';
+import _Icon24CloudSparklesOutline from '@vkontakte/icons/src/svg/24/cloud_sparkles_outline_24.svg?component';
 import _Icon24Coins from '@vkontakte/icons/src/svg/24/coins_24.svg?component';
 import _Icon24CoinsOutline from '@vkontakte/icons/src/svg/24/coins_outline_24.svg?component';
 import _Icon24ColorCorrection from '@vkontakte/icons/src/svg/24/color_correction_24.svg?component';
@@ -1562,6 +1563,7 @@ import _Icon24DocumentArrowUpOutline from '@vkontakte/icons/src/svg/24/document_
 import _Icon24DocumentListOutline from '@vkontakte/icons/src/svg/24/document_list_outline_24.svg?component';
 import _Icon24DocumentOutline from '@vkontakte/icons/src/svg/24/document_outline_24.svg?component';
 import _Icon24DocumentPlusOutline from '@vkontakte/icons/src/svg/24/document_plus_outline_24.svg?component';
+import _Icon24DocumentSparklesOutline from '@vkontakte/icons/src/svg/24/document_sparkles_outline_24.svg?component';
 import _Icon24DocumentStatsOutline from '@vkontakte/icons/src/svg/24/document_stats_outline_24.svg?component';
 import _Icon24DocumentTextOutline from '@vkontakte/icons/src/svg/24/document_text_outline_24.svg?component';
 import _Icon24DollarCircleOutline from '@vkontakte/icons/src/svg/24/dollar_circle_outline_24.svg?component';
@@ -5102,6 +5104,7 @@ export const Icon24CloudArrowUpOutline: IconComponent = _Icon24CloudArrowUpOutli
 export const Icon24CloudOutline: IconComponent = _Icon24CloudOutline;
 export const Icon24CloudPlusOutline: IconComponent = _Icon24CloudPlusOutline;
 export const Icon24CloudSlashOutline: IconComponent = _Icon24CloudSlashOutline;
+export const Icon24CloudSparklesOutline: IconComponent = _Icon24CloudSparklesOutline;
 export const Icon24Coins: IconComponent = _Icon24Coins;
 export const Icon24CoinsOutline: IconComponent = _Icon24CoinsOutline;
 export const Icon24ColorCorrection: IconComponent = _Icon24ColorCorrection;
@@ -5150,6 +5153,7 @@ export const Icon24DocumentArrowUpOutline: IconComponent = _Icon24DocumentArrowU
 export const Icon24DocumentListOutline: IconComponent = _Icon24DocumentListOutline;
 export const Icon24DocumentOutline: IconComponent = _Icon24DocumentOutline;
 export const Icon24DocumentPlusOutline: IconComponent = _Icon24DocumentPlusOutline;
+export const Icon24DocumentSparklesOutline: IconComponent = _Icon24DocumentSparklesOutline;
 export const Icon24DocumentStatsOutline: IconComponent = _Icon24DocumentStatsOutline;
 export const Icon24DocumentTextOutline: IconComponent = _Icon24DocumentTextOutline;
 export const Icon24DollarCircleOutline: IconComponent = _Icon24DollarCircleOutline;
