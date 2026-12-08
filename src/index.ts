@@ -182,6 +182,7 @@ import _Icon16AddOutline from '@vkontakte/icons/src/svg/16/add_outline_16.svg?co
 import _Icon16AddRectangleLine from '@vkontakte/icons/src/svg/16/add_rectangle_line_16.svg?component';
 import _Icon16AddSquareOutline from '@vkontakte/icons/src/svg/16/add_square_outline_16.svg?component';
 import _Icon16Advertising from '@vkontakte/icons/src/svg/16/advertising_16.svg?component';
+import _Icon16AdvertisingOutline from '@vkontakte/icons/src/svg/16/advertising_outline_16.svg?component';
 import _Icon16AlarmOutline from '@vkontakte/icons/src/svg/16/alarm_outline_16.svg?component';
 import _Icon16ArchiveOutline from '@vkontakte/icons/src/svg/16/archive_outline_16.svg?component';
 import _Icon16Arrow2SquarepathOutline from '@vkontakte/icons/src/svg/16/arrow_2_squarepath_outline_16.svg?component';
@@ -3772,6 +3773,7 @@ export const Icon16AddOutline: IconComponent = _Icon16AddOutline;
 export const Icon16AddRectangleLine: IconComponent = _Icon16AddRectangleLine;
 export const Icon16AddSquareOutline: IconComponent = _Icon16AddSquareOutline;
 export const Icon16Advertising: IconComponent = _Icon16Advertising;
+export const Icon16AdvertisingOutline: IconComponent = _Icon16AdvertisingOutline;
 export const Icon16AlarmOutline: IconComponent = _Icon16AlarmOutline;
 export const Icon16ArchiveOutline: IconComponent = _Icon16ArchiveOutline;
 export const Icon16Arrow2SquarepathOutline: IconComponent = _Icon16Arrow2SquarepathOutline;
