@@ -1137,6 +1137,7 @@ import _Icon20RectangleSplit4UnevenOutline from '@vkontakte/icons/src/svg/20/rec
 import _Icon20RefreshOutline from '@vkontakte/icons/src/svg/20/refresh_outline_20.svg?component';
 import _Icon20RemoveCircleOutline from '@vkontakte/icons/src/svg/20/remove_circle_outline_20.svg?component';
 import _Icon20Reorder from '@vkontakte/icons/src/svg/20/reorder_20.svg?component';
+import _Icon20RepeatOutline from '@vkontakte/icons/src/svg/20/repeat_outline_20.svg?component';
 import _Icon20Replay15 from '@vkontakte/icons/src/svg/20/replay_15_20.svg?component';
 import _Icon20ReplayOutline from '@vkontakte/icons/src/svg/20/replay_outline_20.svg?component';
 import _Icon20ReplyCircleFillGray from '@vkontakte/icons/src/svg/20/reply_circle_fill_gray_20.svg?component';
@@ -1658,6 +1659,7 @@ import _Icon24HandHeartFilled from '@vkontakte/icons/src/svg/24/hand_heart_fille
 import _Icon24HandOutline from '@vkontakte/icons/src/svg/24/hand_outline_24.svg?component';
 import _Icon24HandPointUp from '@vkontakte/icons/src/svg/24/hand_point_up_24.svg?component';
 import _Icon24HandPointUpOutline from '@vkontakte/icons/src/svg/24/hand_point_up_outline_24.svg?component';
+import _Icon24HandWaveSparkles from '@vkontakte/icons/src/svg/24/hand_wave_sparkles_24.svg?component';
 import _Icon24HangerOutline from '@vkontakte/icons/src/svg/24/hanger_outline_24.svg?component';
 import _Icon24HashtagOutline from '@vkontakte/icons/src/svg/24/hashtag_outline_24.svg?component';
 import _Icon24Headphones from '@vkontakte/icons/src/svg/24/headphones_24.svg?component';
@@ -4728,6 +4730,7 @@ export const Icon20RectangleSplit4UnevenOutline: IconComponent = _Icon20Rectangl
 export const Icon20RefreshOutline: IconComponent = _Icon20RefreshOutline;
 export const Icon20RemoveCircleOutline: IconComponent = _Icon20RemoveCircleOutline;
 export const Icon20Reorder: IconComponent = _Icon20Reorder;
+export const Icon20RepeatOutline: IconComponent = _Icon20RepeatOutline;
 export const Icon20Replay15: IconComponent = _Icon20Replay15;
 export const Icon20ReplayOutline: IconComponent = _Icon20ReplayOutline;
 export const Icon20ReplyCircleFillGray: IconComponent = _Icon20ReplyCircleFillGray;
@@ -5249,6 +5252,7 @@ export const Icon24HandHeartFilled: IconComponent = _Icon24HandHeartFilled;
 export const Icon24HandOutline: IconComponent = _Icon24HandOutline;
 export const Icon24HandPointUp: IconComponent = _Icon24HandPointUp;
 export const Icon24HandPointUpOutline: IconComponent = _Icon24HandPointUpOutline;
+export const Icon24HandWaveSparkles: IconComponent = _Icon24HandWaveSparkles;
 export const Icon24HangerOutline: IconComponent = _Icon24HangerOutline;
 export const Icon24HashtagOutline: IconComponent = _Icon24HashtagOutline;
 export const Icon24Headphones: IconComponent = _Icon24Headphones;
