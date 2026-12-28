@@ -153,6 +153,7 @@ import _Icon12StarCircle from '@vkontakte/icons/src/svg/12/star_circle_12.svg?co
 import _Icon12StarCircleFillYellow from '@vkontakte/icons/src/svg/12/star_circle_fill_yellow_12.svg?component';
 import _Icon12Stars from '@vkontakte/icons/src/svg/12/stars_12.svg?component';
 import _Icon12StickerSmileOutline from '@vkontakte/icons/src/svg/12/sticker_smile_outline_12.svg?component';
+import _Icon12Storefront from '@vkontakte/icons/src/svg/12/storefront_12.svg?component';
 import _Icon12Story from '@vkontakte/icons/src/svg/12/story_12.svg?component';
 import _Icon12Subtitles from '@vkontakte/icons/src/svg/12/subtitles_12.svg?component';
 import _Icon12Switch from '@vkontakte/icons/src/svg/12/switch_12.svg?component';
@@ -3746,6 +3747,7 @@ export const Icon12StarCircle: IconComponent = _Icon12StarCircle;
 export const Icon12StarCircleFillYellow: IconComponent = _Icon12StarCircleFillYellow;
 export const Icon12Stars: IconComponent = _Icon12Stars;
 export const Icon12StickerSmileOutline: IconComponent = _Icon12StickerSmileOutline;
+export const Icon12Storefront: IconComponent = _Icon12Storefront;
 export const Icon12Story: IconComponent = _Icon12Story;
 export const Icon12Subtitles: IconComponent = _Icon12Subtitles;
 export const Icon12Switch: IconComponent = _Icon12Switch;
